@@ -295,7 +295,7 @@ if __name__ == "__main__":
     grid = numpy.fromfile(
         "merged.bin",
         dtype = numpy.float32,
-    ).reshape(ny, nx)                                                           # [m2]
+    ).reshape((ny, nx))                                                         # [m2]
 
     # Make radii ...
     radii = numpy.linspace(

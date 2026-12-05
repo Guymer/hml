@@ -429,7 +429,7 @@ if __name__ == "__main__":
         grid = numpy.fromfile(
             bname,
             dtype = numpy.float32,
-        ).reshape(ny, nx, 1)                                                    # [m2]
+        ).reshape((ny, nx, 1))                                                  # [m2]
         grid = numpy.flip(grid, axis = 0)                                       # [m2]
         grid /= float(px * px)                                                  # [fraction]
         grid *= 255.0                                                           # [colour level]
@@ -475,7 +475,7 @@ if __name__ == "__main__":
     grid = numpy.fromfile(
         "merged.bin",
         dtype = numpy.float32,
-    ).reshape(ny, nx)                                                           # [m2]
+    ).reshape((ny, nx))                                                         # [m2]
 
     # Make a coloured version (with an alpha channel to hide pixels with no, or
     # little, open land) ...
