@@ -2,20 +2,20 @@ PURE SUBROUTINE findFractionOfPixelWithinCircle(ndiv, xmin, xmax, ymin, ymax, r,
     !f2py threadsafe
 
     ! Import standard modules ...
-    USE ISO_C_BINDING
+    USE, INTRINSIC :: ISO_C_BINDING
 
     IMPLICIT NONE
 
     ! Declare inputs/outputs ...
-    INTEGER(kind = C_LONG_LONG), INTENT(in)                                     :: ndiv
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: xmin
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: xmax
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: ymin
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: ymax
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: r
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: cx
-    REAL(kind = C_DOUBLE), INTENT(in)                                           :: cy
-    REAL(kind = C_DOUBLE), INTENT(out)                                          :: frac
+    INTEGER(kind = C_LONG_LONG), INTENT(IN)                                     :: ndiv
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: xmin
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: xmax
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: ymin
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: ymax
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: r
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: cx
+    REAL(kind = C_DOUBLE), INTENT(IN)                                           :: cy
+    REAL(kind = C_DOUBLE), INTENT(OUT)                                          :: frac
 
     ! Declare internal variables ...
     INTEGER(kind = C_LONG_LONG)                                                 :: ix

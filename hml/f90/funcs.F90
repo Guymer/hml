@@ -1,6 +1,11 @@
 MODULE funcs
     IMPLICIT NONE
 
+    PRIVATE
+
+    PUBLIC findFractionOfPixelWithinCircle,                                     &
+        sumImageWithinCircle
+
     CONTAINS
 
     ! Include functions and subroutines ...
